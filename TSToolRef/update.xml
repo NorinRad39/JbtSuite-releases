@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <item>
-  <version>2.0.62.3</version>
-  <url>https://github.com/NorinRad39/JbtSuite-releases/releases/download/v2.0.62.3/JbtSuite-2.0.62.3-beta-setup.exe</url>
+  <version>2.0.62.4</version>
+  <url>https://github.com/NorinRad39/JbtSuite-releases/releases/download/v2.0.62.4/JbtSuite-2.0.62.4-beta-setup.exe</url>
   <mandatory>true</mandatory>
   <args>/SILENT /SP- /ORIGINE=toolref</args>
 </item>
