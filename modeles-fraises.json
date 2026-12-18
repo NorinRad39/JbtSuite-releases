@@ -1,0 +1,318 @@
+{
+  "Series": [
+    {
+      "Motif": "4JJCR *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "torique",
+      "NZ": 4,
+      "ModeleDegagee": "TOR dégagée",
+      "ModeleCylindrique": "TOR cylindrique",
+      "DossierCible": ["Outillage model", "Torique", "{Matiere} {NZ} dents"],
+      "Detalonnage": 0.1,
+      "AngleCone": 15,
+      "Colonnes": {"D1": "D", "D2": "D1", "D3": "d", "L1": "L1", "L2": "L2", "L3": "L", "R": "R"},
+      "ModeleAssemblage": "TOR dégagée assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "BT40 Ø50"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "HSK Ø15"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "HSK Ø20"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "HSK Ø28"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "HSK Ø40"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "2JJRB *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "boule",
+      "ModeleDegagee": "B dégagée",
+      "DossierCible": ["Outillage model", "Hemi", "{Matiere}"],
+      "Detalonnage": 0.1,
+      "AngleCone": 15,
+      "Colonnes": {"D1": "D", "D2": "D1", "D3": "d", "L1": "L1", "L2": "L2", "L3": "L", "R": "R"},
+      "ModeleAssemblage": "B dégagée assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "BT40 Ø50"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø15"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø20"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø28"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø40"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "3JJRB *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "boule",
+      "ModeleDegagee": "B dégagée",
+      "DossierCible": ["Outillage model", "Hemi", "{Matiere}"],
+      "Detalonnage": 0.1,
+      "AngleCone": 15,
+      "Colonnes": {"D1": "D", "D2": "D1", "D3": "d", "L1": "L1", "L2": "L2", "L3": "L", "R": "R"},
+      "ModeleAssemblage": "B dégagée assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "BT40 Ø50"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø15"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø20"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø28"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø40"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "4STE *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "chanfrein",
+      "NZ": 4,
+      "ModeleDegagee": "CH",
+      "DossierCible": ["Outillage model", "Fraise a Ch"],
+      "Colonnes": {"Angle": "Angle", "D1": "d", "L3": "L"},
+      "ModeleAssemblage": "CH assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise a Ch", "BT40 Ø50"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise a Ch", "HSK Ø15"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise a Ch", "HSK Ø20"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise a Ch", "HSK Ø28"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise a Ch", "HSK Ø40"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "4TRS *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "scie",
+      "NZ": 4,
+      "ModeleDegagee": "3T rayonnée",
+      "DossierCible": ["Outillage model", "3T", "Rayonner"],
+      "AngleCone": 15,
+      "Colonnes": {"D1": "D", "D2": "D1", "D3": "d", "L1": "L1", "L2": "L2", "L3": "L", "R": "R"},
+      "ModeleAssemblage": "3T rayonnée assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "2JJSP *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "lollipop",
+      "ModeleDegagee": "3D type A",
+      "ModeleCylindrique": "3D type B",
+      "DossierCible": ["Outillage model", "Fraise 3D"],
+      "AngleCone": 15,
+      "Colonnes": {"Angle": "Angle", "D1": "D", "D3": "d", "L2": "L2", "L3": "L"},
+      "ModeleAssemblage": "3D type A assemblée",
+      "ModeleAssemblageB": "3D type B assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "4JJSP *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "lollipop",
+      "ModeleDegagee": "3D type A",
+      "ModeleCylindrique": "3D type B",
+      "DossierCible": ["Outillage model", "Fraise 3D"],
+      "AngleCone": 15,
+      "Colonnes": {"Angle": "Angle", "D1": "D", "D3": "d", "L2": "L2", "L3": "L"},
+      "ModeleAssemblage": "3D type A assemblée",
+      "ModeleAssemblageB": "3D type B assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "4JJSPM *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "lollipop",
+      "ModeleDegagee": "3D type A",
+      "ModeleCylindrique": "3D type B",
+      "DossierCible": ["Outillage model", "Fraise 3D"],
+      "AngleCone": 15,
+      "Colonnes": {"Angle": "Angle", "D1": "D", "D3": "d", "L2": "L2", "L3": "L"},
+      "ModeleAssemblage": "3D type A assemblée",
+      "ModeleAssemblageB": "3D type B assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "2CTE *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "conique",
+      "ModeleDegagee": "2T conique",
+      "DossierCible": ["Outillage model", "Conique"],
+      "Colonnes": {"Angle": "Angle", "D1": "D", "D3": "d", "L1": "L1", "L3": "L"},
+      "ModeleAssemblage": "2T conique assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Conique"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Conique"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Conique"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Conique"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Conique"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "4CTE *",
+      "Fabricant": "JJTOOLS",
+      "Famille": "conique",
+      "ModeleDegagee": "2T conique",
+      "DossierCible": ["Outillage model", "Conique"],
+      "Colonnes": {"Angle": "Angle", "D1": "D", "D3": "d", "L1": "L1", "L3": "L"},
+      "ModeleAssemblage": "2T conique assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Conique"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Conique"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Conique"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Conique"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Conique"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "*",
+      "Famille": "torique",
+      "ModeleDegagee": "TOR dégagée",
+      "ModeleCylindrique": "TOR cylindrique",
+      "DossierCible": ["Outillage model", "Torique", "{Matiere} {NZ} dents"],
+      "Detalonnage": 0.1,
+      "AngleCone": 15,
+      "Colonnes": {"D1": "D", "D2": "D1", "D3": "d", "L1": "L1", "L2": "L2", "L3": "L", "R": "R"},
+      "ModeleAssemblage": "TOR dégagée assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "BT40 Ø50"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "HSK Ø15"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "HSK Ø20"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "HSK Ø28"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise torique", "{Matiere}", "HSK Ø40"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "*",
+      "Famille": "boule",
+      "ModeleDegagee": "B dégagée",
+      "DossierCible": ["Outillage model", "Hemi", "{Matiere}"],
+      "Detalonnage": 0.1,
+      "AngleCone": 15,
+      "Colonnes": {"D1": "D", "D2": "D1", "D3": "d", "L1": "L1", "L2": "L2", "L3": "L", "R": "R"},
+      "ModeleAssemblage": "B dégagée assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "BT40 Ø50"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø15"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø20"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø28"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise Hemispherique", "{Matiere}", "HSK Ø40"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "*",
+      "Famille": "chanfrein",
+      "ModeleDegagee": "CH",
+      "DossierCible": ["Outillage model", "Fraise a Ch"],
+      "Colonnes": {"Angle": "Angle", "D1": "d", "L3": "L"},
+      "ModeleAssemblage": "CH assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise a Ch", "BT40 Ø50"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise a Ch", "HSK Ø15"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise a Ch", "HSK Ø20"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise a Ch", "HSK Ø28"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise a Ch", "HSK Ø40"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "*",
+      "Famille": "scie",
+      "ModeleDegagee": "3T rayonnée",
+      "DossierCible": ["Outillage model", "3T", "Rayonner"],
+      "AngleCone": 15,
+      "Colonnes": {"D1": "D", "D2": "D1", "D3": "d", "L1": "L1", "L2": "L2", "L3": "L", "R": "R"},
+      "ModeleAssemblage": "3T rayonnée assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "3T", "Rayonner"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "*",
+      "Famille": "lollipop",
+      "ModeleDegagee": "3D type A",
+      "ModeleCylindrique": "3D type B",
+      "DossierCible": ["Outillage model", "Fraise 3D"],
+      "AngleCone": 15,
+      "Colonnes": {"Angle": "Angle", "D1": "D", "D3": "d", "L2": "L2", "L3": "L"},
+      "ModeleAssemblage": "3D type A assemblée",
+      "ModeleAssemblageB": "3D type B assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Fraise 3D"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "*",
+      "Famille": "conique",
+      "ModeleDegagee": "2T conique",
+      "DossierCible": ["Outillage model", "Conique"],
+      "Colonnes": {"Angle": "Angle", "D1": "D", "D3": "d", "L1": "L1", "L3": "L"},
+      "ModeleAssemblage": "2T conique assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "Conique"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "Conique"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "Conique"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "Conique"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "Conique"], "Coche": true}
+      ]
+    },
+    {
+      "Motif": "*",
+      "Famille": "deux-tailles",
+      "ModeleDegagee": "2T dégagée",
+      "ModeleCylindrique": "2T cylindrique",
+      "DossierCible": ["Outillage model", "2 Tailles", "{Matiere}"],
+      "Detalonnage": 0.1,
+      "AngleCone": 15,
+      "Colonnes": {"D1": "D", "D2": "D1", "D3": "d", "L1": "L1", "L2": "L2", "L3": "L"},
+      "ModeleAssemblage": "2T dégagée assemblée",
+      "DossierMandrins": ["Outillage model", "Mandrin"],
+      "Mandrins": [
+        {"Nom": "BT40", "Dossier": ["Assemblage", "2 Tailles", "{Matiere}", "BT40 Ø50"], "Coche": true},
+        {"Nom": "HSK15", "Dossier": ["Assemblage", "2 Tailles", "{Matiere}", "HSK Ø15"], "Coche": false},
+        {"Nom": "HSK20", "Dossier": ["Assemblage", "2 Tailles", "{Matiere}", "HSK Ø20"], "Coche": false},
+        {"Nom": "HSK28", "Dossier": ["Assemblage", "2 Tailles", "{Matiere}", "HSK Ø28"], "Coche": true},
+        {"Nom": "HSK40", "Dossier": ["Assemblage", "2 Tailles", "{Matiere}", "HSK Ø40"], "Coche": true}
+      ]
+    }
+  ]
+}
